@@ -3,6 +3,11 @@
   <img alt="Krishna Anand Patel: AI/ML Engineer, Computer Vision, Deep Learning" src="assets/banner-light.svg" width="100%">
 </picture>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/krishnapatel105/"><img alt="LinkedIn: krishnapatel105" src="https://img.shields.io/badge/LinkedIn-krishnapatel105-0A66C2?style=flat-square"></a>
+  <a href="https://leetcode.com/u/KrishnaKurmi_141/"><img alt="LeetCode: KrishnaKurmi_141" src="https://img.shields.io/badge/LeetCode-KrishnaKurmi__141-FFA116?style=flat-square&logo=leetcode&logoColor=white"></a>
+</p>
+
 ## About
 
 I build AI systems that perceive the physical world, and I take them all the way to working software:
