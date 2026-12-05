@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/krishnapatel105/"><img alt="LinkedIn: krishnapatel105" src="https://img.shields.io/badge/LinkedIn-krishnapatel105-0A66C2?style=flat-square"></a>
-  <a href="https://leetcode.com/u/KrishnaKurmi_141/"><img alt="LeetCode: KrishnaKurmi_141" src="https://img.shields.io/badge/LeetCode-KrishnaKurmi__141-FFA116?style=flat-square&logo=leetcode&logoColor=white"></a>
+  <a href="https://leetcode.com/u/KrishnaKurmi_141/"><img alt="LeetCode problems solved" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FKrishna105-ui%2FKrishna105-ui%2Fmain%2Fassets%2Fleetcode.json&style=flat-square&cacheSeconds=3600"></a>
 </p>
 
 ## About
